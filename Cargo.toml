@@ -1,0 +1,13 @@
+[package]
+name = "ccal"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.5.59", features = ["derive"] }
+clap_complete = "4.5.66"
+chrono = "0.4.43"
+
+[[bin]]
+name = "ccal"
+path = "src/main.rs"
